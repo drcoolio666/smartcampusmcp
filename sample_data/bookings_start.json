@@ -1,0 +1,4 @@
+[
+  {"booking_id": "BK1001", "room_id": "EP_A338", "student_id": "20160001", "student_name": "Sam Lee", "day": "Monday", "time_slot": "09:00 to 11:00", "purpose": "Python study group"},
+  {"booking_id": "BK1002", "room_id": "NB_105", "student_id": "20160002", "student_name": "Mia Tran", "day": "Wednesday", "time_slot": "13:00 to 15:00", "purpose": "Project meeting"}
+]

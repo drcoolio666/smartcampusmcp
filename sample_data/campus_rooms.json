@@ -1,0 +1,12 @@
+[
+  {"room_id": "EP_A338", "name": "Computer Lab A338", "campus": "East Perth", "building": "A", "capacity": 24, "room_type": "Computer Lab", "equipment": ["Projector", "Whiteboard", "Desktop PCs"], "accessible": true, "available": true},
+  {"room_id": "EP_A210", "name": "Seminar Room A210", "campus": "East Perth", "building": "A", "capacity": 32, "room_type": "Seminar Room", "equipment": ["Projector", "Whiteboard", "Video Conferencing"], "accessible": true, "available": true},
+  {"room_id": "EP_B104", "name": "Study Pod B104", "campus": "East Perth", "building": "B", "capacity": 6, "room_type": "Study Pod", "equipment": ["Whiteboard", "TV Screen"], "accessible": true, "available": true},
+  {"room_id": "EP_B112", "name": "Study Pod B112", "campus": "East Perth", "building": "B", "capacity": 8, "room_type": "Study Pod", "equipment": ["Whiteboard"], "accessible": false, "available": false},
+  {"room_id": "EP_C201", "name": "Data Science Lab C201", "campus": "East Perth", "building": "C", "capacity": 20, "room_type": "Computer Lab", "equipment": ["Projector", "Desktop PCs", "Dual Monitors"], "accessible": true, "available": true},
+  {"room_id": "NB_105", "name": "Meeting Room 105", "campus": "Northbridge", "building": "1", "capacity": 12, "room_type": "Meeting Room", "equipment": ["TV Screen", "Whiteboard", "Video Conferencing"], "accessible": true, "available": true},
+  {"room_id": "NB_118", "name": "Quiet Study Pod 118", "campus": "Northbridge", "building": "1", "capacity": 4, "room_type": "Study Pod", "equipment": ["Whiteboard"], "accessible": true, "available": false},
+  {"room_id": "NB_204", "name": "Tech Lab 204", "campus": "Northbridge", "building": "2", "capacity": 28, "room_type": "Computer Lab", "equipment": ["Projector", "Whiteboard", "Desktop PCs"], "accessible": true, "available": true},
+  {"room_id": "NB_220", "name": "Project Studio 220", "campus": "Northbridge", "building": "2", "capacity": 16, "room_type": "Project Studio", "equipment": ["TV Screen", "Whiteboard"], "accessible": true, "available": true},
+  {"room_id": "NB_310", "name": "Lecture Room 310", "campus": "Northbridge", "building": "3", "capacity": 45, "room_type": "Lecture Room", "equipment": ["Projector", "Microphone", "Whiteboard"], "accessible": true, "available": true}
+]
